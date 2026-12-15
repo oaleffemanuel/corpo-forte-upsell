@@ -166,3 +166,23 @@ footer a{color:var(--muted);margin:0 8px}
 @keyframes badgeWiggle{0%,86%,100%{transform:rotate(0)}89%{transform:rotate(-3deg) scale(1.04)}92%{transform:rotate(3deg) scale(1.04)}95%{transform:rotate(-2deg)}98%{transform:rotate(1deg)}}
 @media (prefers-reduced-motion:reduce){.badge.ok span,.badge .tick{animation:none}}
 @media (min-width:860px){.callout{font-size:27px;padding:16px 28px}}
+
+/* quebra de linha equilibrada nos destaques */
+.callout,.pull,h1,h2{text-wrap:balance}
+.callout{max-width:440px}
+
+/* bloco "você não precisa decidir sozinho" */
+.path-card{background:linear-gradient(160deg,var(--blue-50),#fff 70%);border:1px solid var(--blue-100);border-radius:24px;padding:28px 22px 30px;margin-top:10px;text-align:center}
+.path-card .section-title{margin-top:0}
+.path-text p{color:var(--ink-soft)}
+.steps{list-style:none;margin:18px 0 6px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.steps li{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:600;font-size:16px;line-height:1.35;box-shadow:0 4px 14px rgba(15,23,42,.04)}
+.steps span{width:28px;height:28px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;flex-shrink:0}
+.path-phone{position:relative;display:flex;justify-content:center;margin-top:22px}
+.phone.glow{margin:0;box-shadow:0 24px 60px rgba(37,99,235,.28)}
+.float-tag{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);background:#fff;border:1.5px solid var(--go-line);color:var(--go-dark);font-weight:800;font-size:14px;padding:8px 14px;border-radius:999px;box-shadow:0 10px 24px rgba(15,23,42,.15);white-space:nowrap}
+@media (min-width:860px){
+  .path-card{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center;text-align:left;padding:44px 48px}
+  .path-phone{margin-top:0}
+  .float-tag{left:auto;right:-30px;transform:none;bottom:60px}
+}
