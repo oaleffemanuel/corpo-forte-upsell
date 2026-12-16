@@ -186,3 +186,24 @@ footer a{color:var(--muted);margin:0 8px}
   .path-phone{margin-top:0}
   .float-tag{left:auto;right:-30px;transform:none;bottom:60px}
 }
+
+/* stepper (topo) */
+.stepper{display:flex;align-items:flex-start;justify-content:center;max-width:520px;margin:0 auto 22px}
+.stepper .st{display:flex;flex-direction:column;align-items:center;gap:8px;width:96px;flex-shrink:0}
+.stepper .st i{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:17px;background:#E5E7EB;color:#64748B}
+.stepper .st span{font-size:14px;font-weight:700;color:#94A3B8;line-height:1.25}
+.stepper .st.done i{background:var(--go);color:#fff}
+.stepper .st.done span{color:var(--ink)}
+.stepper .st.now i{background:var(--go);color:#fff;box-shadow:0 0 0 7px var(--go-bg)}
+.stepper .st.now span{color:var(--go-dark)}
+.stepper .bar{flex:1;height:4px;border-radius:4px;background:#E5E7EB;margin-top:19px;min-width:24px}
+.stepper .bar.done{background:var(--go)}
+@media (max-width:420px){.stepper .st{width:78px}.stepper .st span{font-size:12.5px}.stepper .st i{width:36px;height:36px;font-size:15px}.stepper .bar{margin-top:16px}}
+/* lista de programas */
+.programs{list-style:none;padding:0;margin:4px 0 22px;display:flex;flex-wrap:wrap;gap:8px}
+.programs li{background:var(--blue-50);border:1px solid var(--blue-100);color:var(--blue-dark);font-weight:700;font-size:14.5px;padding:8px 13px;border-radius:999px;line-height:1.3}
+.programs li.plus{background:#fff;border-style:dashed;font-weight:600;color:var(--ink-soft)}
+/* tela do app rolando */
+.phone .screen img.scroll{animation:appScroll 22s ease-in-out 1s infinite alternate}
+@keyframes appScroll{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(calc(-100% + 500px))}}
+@media (prefers-reduced-motion:reduce){.phone .screen img.scroll{animation:none}}
