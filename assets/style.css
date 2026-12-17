@@ -220,3 +220,6 @@ footer a{color:var(--muted);margin:0 8px}
 .installments{display:block;margin:12px auto 0;max-width:260px;width:100%;padding:10px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;font-size:15px;font-family:inherit}
 .installments:empty{display:none}
 .audio-card .wa{font-weight:800;color:#128C7E;font-size:13px}
+.proof-title{text-align:center;margin:0 auto 22px;max-width:640px}
+.print,.prints2,.audio-card{margin-bottom:6px}
+.print + .btn{margin-top:26px}
